@@ -34,7 +34,7 @@ assert(app.includes('mastery:loadMastery()'),"攻略データをバックアッ�
 for(const id of ["current-rank","unit-mastery-grid","summer-mastery-grid","summer-region-selector","achievement-banner","rank-toggle","rank-details"]){assert(html.includes(`id="${id}"`),`${id}: v9表示`)}
 assert(html.includes('id="rank-details" class="rank-details hidden"'),"ランク詳細は初期状態で閉じる");
 assert(app.includes('function toggleRankDetails()'),"ランク詳細の開閉処理");
-assert(sw.includes('social-quiz-v11-7-1-ipad-layout-r1'),"v11.7.1キャッシュ");
+assert(sw.includes('social-quiz-v11-7-2-stable-update-r1'),"v11.7.2キャッシュ");
 assert(sw.includes('20261016-v11-7-1-r1'),"v11.7.1更新識別子");
 assert(html.includes('id="school-days-ring"')&&html.includes('id="countdown-settings-form"'),"カウントダウン表示と設定");
 assert(/class="countdown-ring-core"[^>]*>.*id="school-days-progress"[^<]*<\/span><\/div>/.test(html),"経過日数は円の中央に表示");
